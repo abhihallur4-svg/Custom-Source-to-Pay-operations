@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>e98c8b64c3f77a10dd083342b4013112</documentkey>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_question">
+    <sys_decision_question action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer/>
+        <condition/>
+        <decision_table display_value="S2P Item Determination">cedac3ecc3b77a10dd083342b40131a8</decision_table>
+        <default_answer>true</default_answer>
+        <input_table>var__m_sys_decision_input_cedac3ecc3b77a10dd083342b40131a8</input_table>
+        <label>S2P Item Determination default result</label>
+        <marked_for_deletion>false</marked_for_deletion>
+        <order>100</order>
+        <sys_class_name>sys_decision_question</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 07:07:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e98c8b64c3f77a10dd083342b4013112</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>S2P Item Determination default result</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name>sys_decision_question_e98c8b64c3f77a10dd083342b4013112</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 07:07:08</sys_updated_on>
+    </sys_decision_question>
+</record_update>
+]]></payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 07:07:08</sys_created_on>
+        <sys_id>a18c8b64c3f77a10dd083342b4013114</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>S2P Item Determination default result</sys_name>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name>sys_metadata_link_a18c8b64c3f77a10dd083342b4013114</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 07:07:08</sys_updated_on>
+        <tablename>sys_decision_question</tablename>
+    </sys_metadata_link>
+</record_update>

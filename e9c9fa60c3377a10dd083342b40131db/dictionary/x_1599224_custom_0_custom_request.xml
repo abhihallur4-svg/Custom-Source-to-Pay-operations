@@ -1,5 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element db_object_id="2c3abea0c3377a10dd083342b40131a9" label="Custom Request" max_length="40" name="x_1599224_custom_0_custom_request" type="collection">
+        <element label="Department" max_length="32" name="department" reference="cmn_department" type="reference"/>
+        <element choice="1" label="Urgency" max_length="40" name="urgency" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="2" value="low"/>
+                <element inactive_on_update="false" label="High" sequence="0" value="high"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+            </choice>
+        </element>
+        <element label="Item Type" max_length="40" name="item_type" type="string"/>
+        <element label="Quantity" max_length="40" name="quantity" type="integer"/>
+        <element label="Item Category" max_length="40" name="item_category" type="string"/>
+        <element label="Determined Item" max_length="8000" name="determined_item" type="string"/>
+        <element label="Determined Item Name" max_length="4000" name="determined_item_name" type="string"/>
         <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="State" max_length="40" name="state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Ordered" sequence="2" value="ordered"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
+                <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
+            </choice>
+        </element>
+        <element label="RITM Number" max_length="32" name="ritm_number" reference="sc_req_item" type="reference"/>
+        <element label="Requester" max_length="32" name="requester" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="department"/>
+        </index>
+        <index name="index2">
+            <element name="requester"/>
+        </index>
+        <index name="index3">
+            <element name="ritm_number"/>
+        </index>
     </element>
 </database>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="item_option_new_set">
+    <item_option_new_set action="INSERT_OR_UPDATE">
+        <create_roles/>
+        <description/>
+        <display_title>false</display_title>
+        <internal_name>custom_s2p_hardware_details</internal_name>
+        <layout>normal</layout>
+        <name/>
+        <order>300</order>
+        <read_roles/>
+        <set_attributes/>
+        <sys_class_name>item_option_new_set</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 06:44:43</sys_created_on>
+        <sys_id>cc57c364c3b77a10dd083342b4013108</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name>Custom S2P Hardware Details</sys_name>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name>item_option_new_set_cc57c364c3b77a10dd083342b4013108</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-03-20 06:51:09</sys_updated_on>
+        <title>Custom S2P Hardware Details</title>
+        <type>one_to_one</type>
+        <version>25</version>
+        <write_roles/>
+    </item_option_new_set>
+</record_update>
