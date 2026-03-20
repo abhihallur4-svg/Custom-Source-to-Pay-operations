@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 05:47:10</sys_created_on>
+        <sys_id>523a72e0c3377a10dd083342b40131a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1599224_custom_0_custom_request.x_1599224_custom_0.user</sys_name>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_security_acl display_value="x_1599224_custom_0_custom_request">da3a72e0c3377a10dd083342b4013141</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_523a72e0c3377a10dd083342b40131a8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 05:47:10</sys_updated_on>
+        <sys_user_role display_value="x_1599224_custom_0.user" name="x_1599224_custom_0.user">2dc93e60c3377a10dd083342b4013105</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
