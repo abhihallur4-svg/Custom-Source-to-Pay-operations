@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="parent_record" label="Parent record" language="en" table="var__m_sys_pd_snapshot_input_25f7afacc3fb7a10dd083342b4013195">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>parent_record</element>
+            <help/>
+            <hint/>
+            <label>Parent record</label>
+            <language>en</language>
+            <name>var__m_sys_pd_snapshot_input_25f7afacc3fb7a10dd083342b4013195</name>
+            <plural>Parent record</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-20 09:07:01</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Parent record</sys_name>
+            <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+            <sys_update_name>sys_documentation_var__m_sys_pd_snapshot_input_25f7afacc3fb7a10dd083342b4013195_parent_record_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-20 09:07:01</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

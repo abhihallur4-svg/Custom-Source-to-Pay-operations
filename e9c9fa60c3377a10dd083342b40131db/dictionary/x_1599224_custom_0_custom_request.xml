@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element db_object_id="2c3abea0c3377a10dd083342b40131a9" label="Custom Request" max_length="40" name="x_1599224_custom_0_custom_request" type="collection">
+    <element audit="true" db_object_id="2c3abea0c3377a10dd083342b40131a9" label="Custom Request" max_length="40" name="x_1599224_custom_0_custom_request" type="collection">
         <element label="Department" max_length="32" name="department" reference="cmn_department" type="reference"/>
         <element choice="1" label="Urgency" max_length="40" name="urgency" type="choice">
             <choice>

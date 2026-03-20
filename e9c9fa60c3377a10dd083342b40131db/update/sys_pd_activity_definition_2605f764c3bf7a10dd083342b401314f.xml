@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_pd_activity_definition">
+    <sys_pd_activity_definition action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>false</active>
+        <activity_type/>
+        <additional_functionality/>
+        <ai_agent_execution_mode/>
+        <ai_agent_field_display_preferences>enable_ai_agent=all;ai_agent_objective=all;ai_agent_run_as=all;</ai_agent_field_display_preferences>
+        <ai_agent_objective/>
+        <ai_agent_run_as>playbook_user</ai_agent_run_as>
+        <ai_agent_run_with_roles/>
+        <ai_agent_user/>
+        <badge/>
+        <category display_value="Generic Activity">b51cee574320311089db5fb208b8f269</category>
+        <description/>
+        <enable_ai_agent>off</enable_ai_agent>
+        <experience_display_preferences/>
+        <input_display_preferences/>
+        <inputs/>
+        <label>Send SMS</label>
+        <name>send_sms</name>
+        <outputs/>
+        <required_roles/>
+        <source>d2733cb27333001099792f163cf6a77f</source>
+        <source_type>sys_hub_action_type_definition</source_type>
+        <sys_class_name>sys_pd_activity_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 10:04:09</sys_created_on>
+        <sys_id>2605f764c3bf7a10dd083342b401314f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Send SMS</sys_name>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name>sys_pd_activity_definition_2605f764c3bf7a10dd083342b401314f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 10:04:09</sys_updated_on>
+        <system_level>false</system_level>
+        <table>global</table>
+        <type_vals/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_pd_activity_definition>
+    <sys_translated_text action="delete_multiple" query="documentkey=2605f764c3bf7a10dd083342b401314f"/>
+    <sys_variable_value action="delete_multiple" query="document_key=2605f764c3bf7a10dd083342b401314f"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_input_d2733cb27333001099792f163cf6a77f^id=2605f764c3bf7a10dd083342b401314f"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_output_d2733cb27333001099792f163cf6a77f^id=2605f764c3bf7a10dd083342b401314f"/>
+</record_update>

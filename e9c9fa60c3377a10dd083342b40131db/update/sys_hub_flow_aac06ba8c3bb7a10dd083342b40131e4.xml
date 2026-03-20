@@ -1,0 +1,1831 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1182000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>s2p_item_determination_subflow</internal_name>
+        <label_cache>[{"name":"8061a384-82eb-48ee-bc7f-908ef20c9cf0.record.assigned_to.sys_id","label":"1 - Create Flow Data➛Record➛Assigned to➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sys_user","column_name":"sys_id","usedInstances":{"2781d659-52c4-47c3-8fc8-18d70bcdee49":["conditions"]}},{"name":"8061a384-82eb-48ee-bc7f-908ef20c9cf0.record.vars","label":"1 - Create Flow Data➛Record➛Vars","reference":"","reference_display":"Vars","type":"glide_var","base_type":"glide_var","parent_table_name":"sys_flow_data","column_name":"vars","usedInstances":{"68a4a9f1-eade-405e-8b27-3872f2903575":["item_category-0"]}},{"name":"8061a384-82eb-48ee-bc7f-908ef20c9cf0.record","label":"1 - Create Flow Data➛Record","reference":"sys_flow_data","reference_display":"Flow Data","type":"reference","base_type":"reference","usedInstances":{"4ccea205-c31d-4eb8-af58-b906cac2bf1a":["record"],"68a4a9f1-eade-405e-8b27-3872f2903575":["item_category-0","record-3"]},"attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"a84140d4-4607-4e97-a968-ee79f23bf1e0"}},{"name":"subflow.assignment_group","label":"Input➛assignment_group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"8061a384-82eb-48ee-bc7f-908ef20c9cf0":["assignment_group"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"f3f5bc5a-3eee-4835-9c41-266327d3e785","uiTypeLabel":"Reference"}},{"name":"subflow.assigned_to","label":"Input➛assigned_to","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"8061a384-82eb-48ee-bc7f-908ef20c9cf0":["assigned_to"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"45996d9b-b637-45b6-81fc-1c4fe7cbd0fc","uiTypeLabel":"Reference"}}]</label_cache>
+        <master_snapshot>f334ebe0c3fb7a10dd083342b4013113</master_snapshot>
+        <master_snapshot_digest/>
+        <name>S2P Item Determination Subflow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:35:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>aac06ba8c3bb7a10dd083342b40131e4</sys_id>
+        <sys_mod_count>30</sys_mod_count>
+        <sys_name>S2P Item Determination Subflow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name>sys_hub_flow_aac06ba8c3bb7a10dd083342b40131e4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:55:24</sys_updated_on>
+        <type>subflow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2026-03-20 01:55:26">fb45eba4c3fb7a10dd083342b40131d1</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_variable_value action="delete_multiple" query="document_key=aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_aac06ba8c3bb7a10dd083342b40131e4^id=aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=aac06ba8c3bb7a10dd083342b40131e4^sys_idNOT IN2ac06ba8c3bb7a10dd083342b40131e5"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>aac06ba8c3bb7a10dd083342b40131e4</id>
+        <name>S2P Item Determination Subflow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:35:40</sys_created_on>
+        <sys_id>2ac06ba8c3bb7a10dd083342b40131e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:35:40</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=2ac06ba8c3bb7a10dd083342b40131e5"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=aac06ba8c3bb7a10dd083342b40131e4^sys_idNOT IN5c01e3e8c3bb7a10dd083342b401310c,9401e3e8c3bb7a10dd083342b4013116,d801e3e8c3bb7a10dd083342b401311b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=f3f5bc5a-3eee-4835-9c41-266327d3e785</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sys_user_group</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>assignment_group</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>assignment_group</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</model>
+        <model_id>aac06ba8c3bb7a10dd083342b40131e4</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sys_user_group">sys_user_group</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:36:37</sys_created_on>
+        <sys_id>5c01e3e8c3bb7a10dd083342b401310c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:36:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5c01e3e8c3bb7a10dd083342b401310c"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d30c54e0-d0fa-414c-babb-110450907ee0</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>message</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>message</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</model>
+        <model_id>aac06ba8c3bb7a10dd083342b40131e4</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:36:37</sys_created_on>
+        <sys_id>9401e3e8c3bb7a10dd083342b4013116</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9401e3e8c3bb7a10dd083342b4013116"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=45996d9b-b637-45b6-81fc-1c4fe7cbd0fc</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sys_user</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>assigned_to</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>assigned_to</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</model>
+        <model_id>aac06ba8c3bb7a10dd083342b40131e4</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sys_user">sys_user</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:36:37</sys_created_on>
+        <sys_id>d801e3e8c3bb7a10dd083342b401311b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:36:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d801e3e8c3bb7a10dd083342b401311b"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=aac06ba8c3bb7a10dd083342b40131e4^sys_idNOT IN64412fe8c3bb7a10dd083342b40131e9,a8412fe8c3bb7a10dd083342b40131ee,e4416fe8c3bb7a10dd083342b4013102,ec412fe8c3bb7a10dd083342b40131e1"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=0527e3af-7252-40f5-8a50-2b1f8eefe745</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>item_type</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>item_type</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</model>
+        <model_id>aac06ba8c3bb7a10dd083342b40131e4</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_output_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:37:44</sys_created_on>
+        <sys_id>64412fe8c3bb7a10dd083342b40131e9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=64412fe8c3bb7a10dd083342b40131e9"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=329530c2-635d-4637-8c85-e81e3e6c0540</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sys_flow_data</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>record</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>record</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</model>
+        <model_id>aac06ba8c3bb7a10dd083342b40131e4</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_output_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sys_flow_data">sys_flow_data</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:37:44</sys_created_on>
+        <sys_id>a8412fe8c3bb7a10dd083342b40131ee</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:37:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a8412fe8c3bb7a10dd083342b40131ee"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=068e434f-f469-460d-880d-3aee7c8434b9</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>item_category</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>item_category</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</model>
+        <model_id>aac06ba8c3bb7a10dd083342b40131e4</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_output_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:37:44</sys_created_on>
+        <sys_id>e4416fe8c3bb7a10dd083342b4013102</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e4416fe8c3bb7a10dd083342b4013102"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=36a2aa6d-67d4-48f8-a1ef-53617b2dd065</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>quantity</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>quantity</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</model>
+        <model_id>aac06ba8c3bb7a10dd083342b40131e4</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_output_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:37:44</sys_created_on>
+        <sys_id>ec412fe8c3bb7a10dd083342b40131e1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ec412fe8c3bb7a10dd083342b40131e1"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=aac06ba8c3bb7a10dd083342b40131e4^sys_idNOT IN64512b24c3bb7a10dd083342b4013161,f202af6cc3bb7a10dd083342b40131ed"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Flow Data">99008a631b67001094630f28cc4bcb97</action_type>
+        <action_type_parent display_value="Create Flow Data">8d3e35ef1b27001094630f28cc4bcb2a</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>99008a631b67001094630f28cc4bcb97</compiled_snapshot>
+        <display_text/>
+        <flow display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:38:00</sys_created_on>
+        <sys_id>64512b24c3bb7a10dd083342b4013161</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-03-20 09:01:28</sys_updated_on>
+        <ui_id>8061a384-82eb-48ee-bc7f-908ef20c9cf0</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227iSBD9FeRnjPriK28RkCzaDEGQzGo0GqG2ux2sNbbHl2QYxL9vNTZgc0lwdhKtVvOYcnX3qVN1+jT5ulJ8rnQVmyNkMYNixzARwsjWDIo8Yrmu5riObSltJWQLAZlceH7oZ34UQuyJBbkMmjZBRKZTxzEZRpwji1KNOBrCFDMCqdxP44AtP5crpmTcGmZi0ZqKQLhyu1afZQwS3bkf8ESESvfrt7YSswTOzUSidFcHny4FHjBHBJDaryI/VU22jGUsEZ6AQ1xRhm7L9ZNKPEq4hITbiviRiZALwOKxIBVtZcFCzrIoWSrdLMkhkAjG78JgucuY+2EG+yky90fq/4RDKWlXzu0q6TKdeUH0PIOt2KyGcpc2KymVpUFWq1afJ0NTAOBmeSKK09x55LsiLdiDPVkeZL1qrEi4izd7bJZkzAm2q6MgX4Sjgjdlt8G2oRDJU8AkYkmHLLCs1pvOo+cdd9d+uGGu/BhELgsqqYIl7vzaF4Hs7aZHbYVlWeI7eSZRrpTcvz9uUxE81SiYrgWgmS1YHPvh4yxOoid/gwAKWnQeA/ijUzAtUv8x7LDNMHYk751riPc34c8s8SUVn2AbWCxPfAj977kYSqAGokxHNlM1DwlVwxiptoWJ6ugUJlMTjg0SWLdlV3sBS9M9iVDE7HsuKSgoLcmbFfzLJW7ix9kVgHoSJU/rdilabL84+95+zOFMKELwWRZVVLtapbkja+9Uvq/Xx2JtrMoLkG1VeVUe3bqPzuFtrkvysi7LyFuFCXOenBHiQ/Hpt/o+UH3E0jARzFVdzfRUzWJUtRyLqKZneNwkCHNmvoP6mEMxZsLGjukcz7jj7Kf5mflZRXZLoPJIYl82wWYquwDBVmV/AYSWFyUtObstP4zz7AhfKbNiDA801tsGS4HRdxPYGWG9KqrVrtZR9Y4Loz1oJHu3zSoIr/dk6+rrUwq94AB84QFkfSx32kjv5QwVwf6pUfrX18EZ4e/Go6763YB8iOQ51V3TRo5q2pSrmgniZ4yD9drYMMBzPRO9h+E61HThNatjENex4BA5NLANEY9JlMcvuO4+6ZdY7wUY69Yrz29tQZ6H39yEtXc34R24UzfGTfnttxd/oBdjSk1hm0j1DMOG5zCxVJuYrkoNjKlLXcGo8Q7C5Ny2baZ7nkcwhaG3qGbr1OEGpZaHubaf7DRjmaiocTwY9Yejm2PhjeF8oKmx/i6AstXftMRyAK2JD+v/YR/eM3hM9ilHnrpzwfMAKtmvmPb+GPQfbgf9MyY7gcqWlfzJ4Kr/pWq0ldxh2Bon0WMi0qoxD0ez8eTuZjKYTivPm+q6XrSIA1Gbmt7dp/Ht4H5Quexqlfztgzhqdfw5HI+rVejV/EGSREklezCZ3E32uUYNDYOGBHWWelej3uC2xpL5yhvmgubgNzSHNGgOfWNztMbN0Rs2x2jQHPMNzbFeef/V/vtzaDjba+LAdSoX2clX4b7h/+uXIcEaczknKkGGBT8Gia5aCN6ITNeQaRGTMP1XGtC3fwAdu89pQRUAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=64512b24c3bb7a10dd083342b4013161"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:41:09</sys_created_on>
+        <sys_id>f202af6cc3bb7a10dd083342b40131ed</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-03-20 09:01:28</sys_updated_on>
+        <ui_id>4ccea205-c31d-4eb8-af58-b906cac2bf1a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXW/iOBSG/0qVa8w6iROc3o2Aaisx0xWwsxezo8h2joulkDD56Axb9b+vk5gmEMq0O7RSpb3MsY95z+vzcJIv95aKrEuLBAIoIzYd2Q7GNvZ9VzCbc9cXHHMg1sBK2Br0zgxEmkX6+Y7FZRW4v6fYt5lLCaIOcEQoAOJiJFGAKUgHi0BIPGzyHh50ZqTyTcy2n80BOiJWKo4ySKzLL18H1oZl+rcKyKzL+4Ol54qNGYdYb53v1B6qL7ab6jlKRbmGpAjVLjgzmROzcnE90Ss6qZJjDyz4UUASgdYhWZzDwFqzJGJFmm2tyyIrdSADFt0k8fZxx0olRVPnmv3I1T/6h12n2idBFyaMB4+PofGnCcsJK9hCnyyKMnu0K1UC8saSCCQr42LcjTUbbjaFSpMmpWA83mWncblOPjWGWI8HdK6jzLUI2FR1VsqbsuRilX6f70ReqaR2xJQYp4LFj0+sKDLFy6KSc2+VannM7CZ83G6pYn39YS06zNMyq02aT8c380n414fl+PfpPJxPF8v59Xg5rTIghvroNdtsVHIbbrL0TtUKdb3r4W2sH4YyTr/rwnJ1mwyZqMwZ6qtjwysdn9ThzyxT1Y9+1Mfo5Erln4n6VsJ13XhS2q7t+8i2sYuIzX0UUPAQBo8RzyG+5zvWw8DKt/k4ZnneeqwvN/xWVhY1jhtvw/p6mjLrDq2SRaY2xQct7w6Mow+DHabeyc5nbaN3zmxR1brCxgNddR/EyoaLSbP0QiJ/rmtH5LJuxOM6DZS92Kybe/GpWTBIOqeRNJGWyaaZjyBJ8TtC0pT160zueb2P5J7bKg+bxjSi61PfijvHpgEl3EUuJx4igZSIYj1vCDAsPCcaEVv8B+5+StvpOSPbLhZpEqmqrrxLW8EK+LvE2I3GNx//mE2X0z5zxzeddR7KDn3jrtBj4g2Cvdjs2AEGQfdcU5Fg/J4gPNdc3DN7n8E9u9+ENYiozz1MEUhKEXFHFAW24yDfZ5FtExFJ/LozDkenull2XkULtYa0LPRIY7cd7nCfst2/1cu4eoaSHVfTpP6zNIqelGjo4mkaA0sOp5tup9+ujFKDFnnhdDvF1jsi62zjrXX6YLZ1vX4TroRgVA8rhgJXACI+F4hKIZEL3JOuxykf4VeYYeJ0Dwf9Vo3KjNW32BJ1hm+2Z+jYsTRpBTwtzZBU381hfNY/yODk/Y/TL+HUs/vgI65deC2mVjpvwrZ51RWa4T5lYLORx6vvMoaIE9iIBcRBgQ8jIJL6LgtegTJqn+xu2W/lXKwgKmM4L2XP0LGjbNEKeFqaoaxt9H3A5p24Icw/G2G09zIo1klX3DHeOlW9S+7kAlgmVlcK4uo+zXfZEzR2r2UfxO7FvM10cxzbjUAgO9KvjsTxHURdMkKjgHJMdOtxF87I3dd/AWShYQK4FAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f202af6cc3bb7a10dd083342b40131ed"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=aac06ba8c3bb7a10dd083342b40131e4^sys_idNOT INd6e2e320c3fb7a10dd083342b40131a4"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e734abe0c3fb7a10dd083342b4013192</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned>item_category,item_type,quantity,record</outputs_assigned>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:44:57</sys_created_on>
+        <sys_id>d6e2e320c3fb7a10dd083342b40131a4</sys_id>
+        <sys_mod_count>19</sys_mod_count>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:55:22</sys_updated_on>
+        <ui_id>68a4a9f1-eade-405e-8b27-3872f2903575</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W227jNhD9FYKPWVuRbMFRsk8B2kUXaBugSfdlvRAoamSzpUgtL05cw//eGV0SJ8Veennow77Y5hE5c+acGYsHbmPoYvB39tp7tTH86v2Bq5pfccjzbNVAIZdVdSGytK7TYrnMF1WeZsssXfAZN6IF3KkCtKUUATbW7RHeCR0Jx5+18p0W+3dPiNwqXTugRB9mvBMOYwRw/Orw4lHYd1BqUYHGg7fBKbPB419LbTr4ktsnKFMyhP2UxrqaOGUzDg8BTA2YthHaw4y3wtQi0LEJcSDqG6OfgK0yYai2FQ9e/YGhizRNaWcDWKActXhclqNOk0RWSbjpgrJmQIKo9KSf1bE1Pw9lkMLQiKjDicLRYzzoiDXRGDk1t1t7/8uU8I0yfYHjQ22l0I8rEVCGKgbw5EpUdy/EGZAfX1oDGlrMWLai6xApO2d3qs+CpNtko3GRNNreIztqtURIqjBBNUXyBvHvevidcIrK/QnD4GFK96tRHyO8JevTVQH5Mm/mTb66nOertJ4XBX4sBcCFLPBRdcmPvbTlx0hFDSKNcpSDorjBS6e6cI0UdlhccBEmjIp+3h8IfG47Pz9bm7OzaynBe0aVnF/3pTEqjUWParCwBdbUZY/Y6jeQIWG3fQDWRh+YgxCdYYL105MwinhDXchMbCv8Up7ZpvEQWLVnrzKmDPveOevYD9iQmlLcwiBoT2YnlCYZme37yLOxxVjskFjnkCqdWfNkzZlocAQnenQcHkTbabhCNo75rXUBzZFsHdN0WU8bE3R+swGXyOiwq0LSbyR3+7ow62uKNVb2GIXA87UZ4SlWmZWlxEkKUA49QqADiZOYIAn/fv3clDX/8Jofj8fZ4dlM94P85f+dr3B/+Ev45vx/7/w/9p4sId/X5rnzOOgmqLD/18Y/Bvrm+/9i4ic/Toa9vwCIIs8Wn7wAADy96Id4J5eSw6FIV5lYFvm8WEA1zwuAeSUvmvllWkCzSOWlbNKRx/H415b6+wE+14H9K/eIsDJ0DRu27MZX4LisQSqP2t4R9vZkX73HKpU8he6t+53UfMKOfwKeSBxq5AkAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>assigned_to</element>
+        <help/>
+        <hint/>
+        <label>assigned_to</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:36:37</sys_created_on>
+        <sys_id>5401e3e8c3bb7a10dd083342b4013121</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:36:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>assignment_group</element>
+        <help/>
+        <hint/>
+        <label>assignment_group</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:36:37</sys_created_on>
+        <sys_id>5c01e3e8c3bb7a10dd083342b4013114</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:36:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>message</element>
+        <help/>
+        <hint/>
+        <label>message</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:36:37</sys_created_on>
+        <sys_id>9001e3e8c3bb7a10dd083342b401311a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:36:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>quantity</element>
+        <help/>
+        <hint/>
+        <label>quantity</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:37:44</sys_created_on>
+        <sys_id>2c412fe8c3bb7a10dd083342b40131e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:37:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>item_type</element>
+        <help/>
+        <hint/>
+        <label>item_type</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:37:44</sys_created_on>
+        <sys_id>60412fe8c3bb7a10dd083342b40131ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:37:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>record</element>
+        <help/>
+        <hint/>
+        <label>record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:37:44</sys_created_on>
+        <sys_id>ac416fe8c3bb7a10dd083342b4013100</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:37:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>item_category</element>
+        <help/>
+        <hint/>
+        <label>item_category</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_aac06ba8c3bb7a10dd083342b40131e4</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:37:44</sys_created_on>
+        <sys_id>f0416fe8c3bb7a10dd083342b4013106</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:37:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>s2p_item_determination_subflow</internal_name>
+        <label_cache>[{"name":"8061a384-82eb-48ee-bc7f-908ef20c9cf0.record.assigned_to.sys_id","label":"1 - Create Flow Data➛Record➛Assigned to➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sys_user","column_name":"sys_id","usedInstances":{"2781d659-52c4-47c3-8fc8-18d70bcdee49":["conditions"]}},{"name":"8061a384-82eb-48ee-bc7f-908ef20c9cf0.record.vars","label":"1 - Create Flow Data➛Record➛Vars","reference":"","reference_display":"Vars","type":"glide_var","base_type":"glide_var","parent_table_name":"sys_flow_data","column_name":"vars","usedInstances":{"68a4a9f1-eade-405e-8b27-3872f2903575":["item_category-0"]}},{"name":"8061a384-82eb-48ee-bc7f-908ef20c9cf0.record","label":"1 - Create Flow Data➛Record","reference":"sys_flow_data","reference_display":"Flow Data","type":"reference","base_type":"reference","usedInstances":{"4ccea205-c31d-4eb8-af58-b906cac2bf1a":["record"],"68a4a9f1-eade-405e-8b27-3872f2903575":["item_category-0","record-3"]},"attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"a84140d4-4607-4e97-a968-ee79f23bf1e0"}},{"name":"subflow.assignment_group","label":"Input➛assignment_group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"8061a384-82eb-48ee-bc7f-908ef20c9cf0":["assignment_group"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"f3f5bc5a-3eee-4835-9c41-266327d3e785","uiTypeLabel":"Reference"}},{"name":"subflow.assigned_to","label":"Input➛assigned_to","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"8061a384-82eb-48ee-bc7f-908ef20c9cf0":["assigned_to"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"45996d9b-b637-45b6-81fc-1c4fe7cbd0fc","uiTypeLabel":"Reference"}}]</label_cache>
+        <master>true</master>
+        <name>S2P Item Determination Subflow</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f334ebe0c3fb7a10dd083342b4013113</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:55:24</sys_updated_on>
+        <type>subflow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=f334ebe0c3fb7a10dd083342b4013113"/>
+    <sys_variable_value action="delete_multiple" query="document_key=f334ebe0c3fb7a10dd083342b4013113"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_f334ebe0c3fb7a10dd083342b4013113^id=f334ebe0c3fb7a10dd083342b4013113"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=f334ebe0c3fb7a10dd083342b4013113"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=f334ebe0c3fb7a10dd083342b4013113^sys_idNOT INfb34ebe0c3fb7a10dd083342b4013114"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>f334ebe0c3fb7a10dd083342b4013113</id>
+        <name>S2P Item Determination Subflow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:47</sys_created_on>
+        <sys_id>fb34ebe0c3fb7a10dd083342b4013114</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:47</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=fb34ebe0c3fb7a10dd083342b4013114"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=f334ebe0c3fb7a10dd083342b4013113^sys_idNOT IN3334ebe0c3fb7a10dd083342b401314f,7b34ebe0c3fb7a10dd083342b4013116,f734ebe0c3fb7a10dd083342b4013131"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d30c54e0-d0fa-414c-babb-110450907ee0</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>message</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>message</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="S2P Item Determination Subflow">f334ebe0c3fb7a10dd083342b4013113</model>
+        <model_id>f334ebe0c3fb7a10dd083342b4013113</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_f334ebe0c3fb7a10dd083342b4013113</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:47</sys_created_on>
+        <sys_id>3334ebe0c3fb7a10dd083342b401314f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3334ebe0c3fb7a10dd083342b401314f"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=45996d9b-b637-45b6-81fc-1c4fe7cbd0fc</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sys_user</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>assigned_to</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>assigned_to</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="S2P Item Determination Subflow">f334ebe0c3fb7a10dd083342b4013113</model>
+        <model_id>f334ebe0c3fb7a10dd083342b4013113</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_f334ebe0c3fb7a10dd083342b4013113</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sys_user">sys_user</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:47</sys_created_on>
+        <sys_id>7b34ebe0c3fb7a10dd083342b4013116</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7b34ebe0c3fb7a10dd083342b4013116"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=f3f5bc5a-3eee-4835-9c41-266327d3e785</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sys_user_group</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>assignment_group</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>assignment_group</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="S2P Item Determination Subflow">f334ebe0c3fb7a10dd083342b4013113</model>
+        <model_id>f334ebe0c3fb7a10dd083342b4013113</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_f334ebe0c3fb7a10dd083342b4013113</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sys_user_group">sys_user_group</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:47</sys_created_on>
+        <sys_id>f734ebe0c3fb7a10dd083342b4013131</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f734ebe0c3fb7a10dd083342b4013131"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=f334ebe0c3fb7a10dd083342b4013113^sys_idNOT IN0844ebe0c3fb7a10dd083342b40131b3,8444ebe0c3fb7a10dd083342b4013177,8c44ebe0c3fb7a10dd083342b401318f,c444ebe0c3fb7a10dd083342b401319b"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=329530c2-635d-4637-8c85-e81e3e6c0540</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sys_flow_data</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>record</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>record</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="S2P Item Determination Subflow">f334ebe0c3fb7a10dd083342b4013113</model>
+        <model_id>f334ebe0c3fb7a10dd083342b4013113</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_output_f334ebe0c3fb7a10dd083342b4013113</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sys_flow_data">sys_flow_data</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:48</sys_created_on>
+        <sys_id>0844ebe0c3fb7a10dd083342b40131b3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:48</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0844ebe0c3fb7a10dd083342b40131b3"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=068e434f-f469-460d-880d-3aee7c8434b9</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>item_category</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>item_category</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="S2P Item Determination Subflow">f334ebe0c3fb7a10dd083342b4013113</model>
+        <model_id>f334ebe0c3fb7a10dd083342b4013113</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_output_f334ebe0c3fb7a10dd083342b4013113</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:47</sys_created_on>
+        <sys_id>8444ebe0c3fb7a10dd083342b4013177</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8444ebe0c3fb7a10dd083342b4013177"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=0527e3af-7252-40f5-8a50-2b1f8eefe745</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>item_type</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>item_type</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="S2P Item Determination Subflow">f334ebe0c3fb7a10dd083342b4013113</model>
+        <model_id>f334ebe0c3fb7a10dd083342b4013113</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_output_f334ebe0c3fb7a10dd083342b4013113</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:48</sys_created_on>
+        <sys_id>8c44ebe0c3fb7a10dd083342b401318f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:48</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8c44ebe0c3fb7a10dd083342b401318f"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=36a2aa6d-67d4-48f8-a1ef-53617b2dd065</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>quantity</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>quantity</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="S2P Item Determination Subflow">f334ebe0c3fb7a10dd083342b4013113</model>
+        <model_id>f334ebe0c3fb7a10dd083342b4013113</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_output_f334ebe0c3fb7a10dd083342b4013113</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:48</sys_created_on>
+        <sys_id>c444ebe0c3fb7a10dd083342b401319b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:48</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c444ebe0c3fb7a10dd083342b401319b"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f334ebe0c3fb7a10dd083342b4013113"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=f334ebe0c3fb7a10dd083342b4013113"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=f334ebe0c3fb7a10dd083342b4013113^sys_idNOT IN8044ebe0c3fb7a10dd083342b40131dd,c844ebe0c3fb7a10dd083342b40131da"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="S2P Item Determination Subflow">f334ebe0c3fb7a10dd083342b4013113</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:48</sys_created_on>
+        <sys_id>8044ebe0c3fb7a10dd083342b40131dd</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:48</sys_updated_on>
+        <ui_id>4ccea205-c31d-4eb8-af58-b906cac2bf1a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXW/iOBSG/0qVa8w6iROc3o2Aaisx0xWwsxezo8h2joulkDD56Axb9b+vk5gmEMq0O7RSpb3MsY95z+vzcJIv95aKrEuLBAIoIzYd2Q7GNvZ9VzCbc9cXHHMg1sBK2Br0zgxEmkX6+Y7FZRW4v6fYt5lLCaIOcEQoAOJiJFGAKUgHi0BIPGzyHh50ZqTyTcy2n80BOiJWKo4ySKzLL18H1oZl+rcKyKzL+4Ol54qNGYdYb53v1B6qL7ab6jlKRbmGpAjVLjgzmROzcnE90Ss6qZJjDyz4UUASgdYhWZzDwFqzJGJFmm2tyyIrdSADFt0k8fZxx0olRVPnmv3I1T/6h12n2idBFyaMB4+PofGnCcsJK9hCnyyKMnu0K1UC8saSCCQr42LcjTUbbjaFSpMmpWA83mWncblOPjWGWI8HdK6jzLUI2FR1VsqbsuRilX6f70ReqaR2xJQYp4LFj0+sKDLFy6KSc2+VannM7CZ83G6pYn39YS06zNMyq02aT8c380n414fl+PfpPJxPF8v59Xg5rTIghvroNdtsVHIbbrL0TtUKdb3r4W2sH4YyTr/rwnJ1mwyZqMwZ6qtjwysdn9ThzyxT1Y9+1Mfo5Erln4n6VsJ13XhS2q7t+8i2sYuIzX0UUPAQBo8RzyG+5zvWw8DKt/k4ZnneeqwvN/xWVhY1jhtvw/p6mjLrDq2SRaY2xQct7w6Mow+DHabeyc5nbaN3zmxR1brCxgNddR/EyoaLSbP0QiJ/rmtH5LJuxOM6DZS92Kybe/GpWTBIOqeRNJGWyaaZjyBJ8TtC0pT160zueb2P5J7bKg+bxjSi61PfijvHpgEl3EUuJx4igZSIYj1vCDAsPCcaEVv8B+5+StvpOSPbLhZpEqmqrrxLW8EK+LvE2I3GNx//mE2X0z5zxzeddR7KDn3jrtBj4g2Cvdjs2AEGQfdcU5Fg/J4gPNdc3DN7n8E9u9+ENYiozz1MEUhKEXFHFAW24yDfZ5FtExFJ/LozDkenull2XkULtYa0LPRIY7cd7nCfst2/1cu4eoaSHVfTpP6zNIqelGjo4mkaA0sOp5tup9+ujFKDFnnhdDvF1jsi62zjrXX6YLZ1vX4TroRgVA8rhgJXACI+F4hKIZEL3JOuxykf4VeYYeJ0Dwf9Vo3KjNW32BJ1hm+2Z+jYsTRpBTwtzZBU381hfNY/yODk/Y/TL+HUs/vgI65deC2mVjpvwrZ51RWa4T5lYLORx6vvMoaIE9iIBcRBgQ8jIJL6LgtegTJqn+xu2W/lXKwgKmM4L2XP0LGjbNEKeFqaoaxt9H3A5p24Icw/G2G09zIo1klX3DHeOlW9S+7kAlgmVlcK4uo+zXfZEzR2r2UfxO7FvM10cxzbjUAgO9KvjsTxHURdMkKjgHJMdOtxF87I3dd/AWShYQK4FAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8044ebe0c3fb7a10dd083342b40131dd"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Flow Data">99008a631b67001094630f28cc4bcb97</action_type>
+        <action_type_parent display_value="Create Flow Data">8d3e35ef1b27001094630f28cc4bcb2a</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>99008a631b67001094630f28cc4bcb97</compiled_snapshot>
+        <display_text/>
+        <flow display_value="S2P Item Determination Subflow">f334ebe0c3fb7a10dd083342b4013113</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:48</sys_created_on>
+        <sys_id>c844ebe0c3fb7a10dd083342b40131da</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:48</sys_updated_on>
+        <ui_id>8061a384-82eb-48ee-bc7f-908ef20c9cf0</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227iSBD9FeRnjPriK28RkCzaDEGQzGo0GqG2ux2sNbbHl2QYxL9vNTZgc0lwdhKtVvOYcnX3qVN1+jT5ulJ8rnQVmyNkMYNixzARwsjWDIo8Yrmu5riObSltJWQLAZlceH7oZ34UQuyJBbkMmjZBRKZTxzEZRpwji1KNOBrCFDMCqdxP44AtP5crpmTcGmZi0ZqKQLhyu1afZQwS3bkf8ESESvfrt7YSswTOzUSidFcHny4FHjBHBJDaryI/VU22jGUsEZ6AQ1xRhm7L9ZNKPEq4hITbiviRiZALwOKxIBVtZcFCzrIoWSrdLMkhkAjG78JgucuY+2EG+yky90fq/4RDKWlXzu0q6TKdeUH0PIOt2KyGcpc2KymVpUFWq1afJ0NTAOBmeSKK09x55LsiLdiDPVkeZL1qrEi4izd7bJZkzAm2q6MgX4Sjgjdlt8G2oRDJU8AkYkmHLLCs1pvOo+cdd9d+uGGu/BhELgsqqYIl7vzaF4Hs7aZHbYVlWeI7eSZRrpTcvz9uUxE81SiYrgWgmS1YHPvh4yxOoid/gwAKWnQeA/ijUzAtUv8x7LDNMHYk751riPc34c8s8SUVn2AbWCxPfAj977kYSqAGokxHNlM1DwlVwxiptoWJ6ugUJlMTjg0SWLdlV3sBS9M9iVDE7HsuKSgoLcmbFfzLJW7ix9kVgHoSJU/rdilabL84+95+zOFMKELwWRZVVLtapbkja+9Uvq/Xx2JtrMoLkG1VeVUe3bqPzuFtrkvysi7LyFuFCXOenBHiQ/Hpt/o+UH3E0jARzFVdzfRUzWJUtRyLqKZneNwkCHNmvoP6mEMxZsLGjukcz7jj7Kf5mflZRXZLoPJIYl82wWYquwDBVmV/AYSWFyUtObstP4zz7AhfKbNiDA801tsGS4HRdxPYGWG9KqrVrtZR9Y4Loz1oJHu3zSoIr/dk6+rrUwq94AB84QFkfSx32kjv5QwVwf6pUfrX18EZ4e/Go6763YB8iOQ51V3TRo5q2pSrmgniZ4yD9drYMMBzPRO9h+E61HThNatjENex4BA5NLANEY9JlMcvuO4+6ZdY7wUY69Yrz29tQZ6H39yEtXc34R24UzfGTfnttxd/oBdjSk1hm0j1DMOG5zCxVJuYrkoNjKlLXcGo8Q7C5Ny2baZ7nkcwhaG3qGbr1OEGpZaHubaf7DRjmaiocTwY9Yejm2PhjeF8oKmx/i6AstXftMRyAK2JD+v/YR/eM3hM9ilHnrpzwfMAKtmvmPb+GPQfbgf9MyY7gcqWlfzJ4Kr/pWq0ldxh2Bon0WMi0qoxD0ez8eTuZjKYTivPm+q6XrSIA1Gbmt7dp/Ht4H5Quexqlfztgzhqdfw5HI+rVejV/EGSREklezCZ3E32uUYNDYOGBHWWelej3uC2xpL5yhvmgubgNzSHNGgOfWNztMbN0Rs2x2jQHPMNzbFeef/V/vtzaDjba+LAdSoX2clX4b7h/+uXIcEaczknKkGGBT8Gia5aCN6ITNeQaRGTMP1XGtC3fwAdu89pQRUAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c844ebe0c3fb7a10dd083342b40131da"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=f334ebe0c3fb7a10dd083342b4013113"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=f334ebe0c3fb7a10dd083342b4013113^sys_idNOT INc844ebe0c3fb7a10dd083342b40131d7"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e734abe0c3fb7a10dd083342b4013192</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="S2P Item Determination Subflow">f334ebe0c3fb7a10dd083342b4013113</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned>item_category,item_type,quantity,record</outputs_assigned>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:48</sys_created_on>
+        <sys_id>c844ebe0c3fb7a10dd083342b40131d7</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:55:24</sys_updated_on>
+        <ui_id>68a4a9f1-eade-405e-8b27-3872f2903575</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YW2/bNhTHvwqhx8xSdLMsp09Bs2AFugWos77UhUBRhzZX3UpSSTzD332HkmzLuaFpk2Io8pJYf5GH/3PRD7LXVtXoutHqsjpVSixK6+TT2hKZdWJBGHoRh5gFaTqhnptlbhwEoZ+Grhd4rm+NrJIWgCuFhiJhVMOikiuUr2jeGB0/ZkLVOV193CtsKfJMgjno88iqqcQYGqR1gseW+KGk+XtRfrlv8bfaymkK+T2+HrCrV7WRlZaiXPTX7/sQs61YycyY9EYW3GgoM0AvnOYKRlZBy4xqE2urSKDZRZnvhSWm1mVU0Bsl/sXzYtd1zUoOmB/ri7O7TPrCdTI/o5qilYbpRu7qWAkGqqtMBpw2uX471LoFF7UWVdlt0TTNt7urvCnKv7qCWLsAgz41Ck1AbVI13vtE+GxZXX/YujwXZVuV/mZeMZrvrqjG2qWNNn7WViMub5W5U+4UGnIo8MSkoHWNSlLL6kq0p6DpwlnkeOHwvLpGd2ZgHcpMhg62gDrnqJ+18kcqhUn3TwyDm81xf5fiawPvzBC5UQxhEHKbh9HUDiM3s+MY/wQUYMJivJVOrc3IUiv1NqdK7QuFHUq+NibNrmx9gZKuxmYLk6LWp2jqCrdgz2CrtSN+MHsoPLbcOj6al0dHpwx7qojJ7fi0TZaYZEmjsD5EL4HwLGmVKv0HmHbIrA1AikZpIgFnpiSUtE+lQ0zECzPMpGyKFP8JRSrOFWiSrshvHhEl+V3KSpI/cK5zc8QMuhK3Zq6oyE1hSdVOliL9pJKmRmO1RKtmz9xy5hahHJ/orT2zHW5oUedwgm4kUctKamwXI/PGdYNsu9DBWVgsQDqskThn2mkXmn63eeGpb0ysPrNdFCMez8te3sZKvCRh+EBqSLqpMaIEhg+0gybUp/lhU+bW5zfWZrMZrQ940ULiJXgWIc/8B3kG09s8643c4+0pHPNfOfZLcGzsTyCg3J74Y98OXT62Yzp2bT/1eAyY3iQcvxzHuoF7ZdjzM+y7KWZaYgg2Lw8Zhq0utdCrl3klY48izBsgbODjrrOnACx4BdivALAgoj6lUWZHkyy0w5jHNvWA2+Mg8iapj5MUvQzAdmP3yq//xTvYth+D16+WLTR+lC2DV6Eu3uDr53odu5FHgzi0Yx9SnC4AO2UTbk/dGLjvsinjbu9js7mLxqcH+FGSfkO2W5Lu0r2dfk/RPdAOQfphoPcsDZ+NpYF/SFJ8bPcdfwCr5pkiZ939Z+br7eN/Amz5DKhky3MBedY7EKYrD0B42KVDDg/79HNQ7E/Hgct8OwrGGX4nDiZ2zOKxDbEHAUTMHYfus6C4rdTGjHxpfnnqmnjVe9v1mQmFKVwa7d1gXbbCeRdsKF1X8otJfq9t/gMUyH2F1xIAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=f334ebe0c3fb7a10dd083342b4013113"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=f334ebe0c3fb7a10dd083342b4013113"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>assigned_to</element>
+        <help/>
+        <hint/>
+        <label>assigned_to</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_f334ebe0c3fb7a10dd083342b4013113</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:47</sys_created_on>
+        <sys_id>3b34ebe0c3fb7a10dd083342b401312d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>assignment_group</element>
+        <help/>
+        <hint/>
+        <label>assignment_group</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_f334ebe0c3fb7a10dd083342b4013113</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:47</sys_created_on>
+        <sys_id>7334ebe0c3fb7a10dd083342b401314b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>message</element>
+        <help/>
+        <hint/>
+        <label>message</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_f334ebe0c3fb7a10dd083342b4013113</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:47</sys_created_on>
+        <sys_id>8044ebe0c3fb7a10dd083342b4013163</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_f334ebe0c3fb7a10dd083342b4013113"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>item_category</element>
+        <help/>
+        <hint/>
+        <label>item_category</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_f334ebe0c3fb7a10dd083342b4013113</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:47</sys_created_on>
+        <sys_id>0844ebe0c3fb7a10dd083342b401317f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>item_type</element>
+        <help/>
+        <hint/>
+        <label>item_type</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_f334ebe0c3fb7a10dd083342b4013113</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:48</sys_created_on>
+        <sys_id>0844ebe0c3fb7a10dd083342b4013197</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>quantity</element>
+        <help/>
+        <hint/>
+        <label>quantity</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_f334ebe0c3fb7a10dd083342b4013113</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:48</sys_created_on>
+        <sys_id>4844ebe0c3fb7a10dd083342b40131af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>record</element>
+        <help/>
+        <hint/>
+        <label>record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_f334ebe0c3fb7a10dd083342b4013113</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:48</sys_created_on>
+        <sys_id>cc44ebe0c3fb7a10dd083342b40131c0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Custom Source to Pay operations" source="x_1599224_custom_0">e9c9fa60c3377a10dd083342b40131db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Custom Source to Pay operations">e9c9fa60c3377a10dd083342b40131db</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:50:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_f334ebe0c3fb7a10dd083342b4013113"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>aac06ba8c3bb7a10dd083342b40131e4</sys_id>
+        <latest_snapshot>f334ebe0c3fb7a10dd083342b4013113</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch4-11-14-2025_12-03-2025_1405.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=aac06ba8c3bb7a10dd083342b40131e4"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=aac06ba8c3bb7a10dd083342b40131e4^sys_idNOT IN1c442fe0c3fb7a10dd083342b4013120"/>
+    <sys_flow_subflow_plan action="INSERT_OR_UPDATE">
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_subflow_plan","id":"1c442fe0c3fb7a10dd083342b4013120","name":"plan","plan_signature":null}}</plan>
+        <plan_id display_value="S2P Item Determination Subflow">aac06ba8c3bb7a10dd083342b40131e4</plan_id>
+        <snapshot>9cb6e3e8c3fb7a10dd083342b4013169</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 08:50:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1c442fe0c3fb7a10dd083342b4013120</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 08:55:24</sys_updated_on>
+    </sys_flow_subflow_plan>
+</record_update>
